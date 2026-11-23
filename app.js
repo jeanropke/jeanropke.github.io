@@ -18,6 +18,12 @@ const maps = [
     image: new URL("./assets/images/headers/madmax.jpg", import.meta.url).href
   },
   {
+    title: "GTA VI Map",
+    description: "Explore Vice City and Leonida with the interactive map for Grand Theft Auto VI.",
+    url: "https://jeanropke.github.io/GTAVIMap/",
+    image: new URL("./assets/images/headers/gtavi.jpg", import.meta.url).href
+  },
+  {
     title: "GTA V Map",
     description: "Explore Los Santos and Blaine County, find collectibles and activities, plan routes, and use the save reader to import your GTA V save file and track your progress.",
     url: "https://jeanropke.github.io/GTAVMap/",
